@@ -1,6 +1,27 @@
 {
   "releases": [
     {
+      "version": "0.2.32",
+      "build": "202612201109",
+      "commit": "18366efb47c0cd5b74a9b0de35410fd5cbf41bce",
+      "date": "2026-12-20T11:12:08Z",
+      "url": "https://github.com/yvokeller/strudel-agent-releases/releases/download/v0.2.32/Strudel-0.2.32-202612201109.dmg",
+      "length": 29378236,
+      "edSignature": "gwv+dVZ2mqsQ1nkf5+7+I1wQNXGWwRodDdB8f7iCcNYab761yopVvIPAr6G0Vr39ZhyjiJ0lk2ZwYDh6CHKvDg==",
+      "minimumSystemVersion": "26.0",
+      "notes": [
+        "Tool calls in words instead of JSON (web, iOS, status lines)",
+        "Call screen like a phone call: the duration instead of status text, a smooth speaking animation",
+        "ChatGPT voice in the iOS / Mac app (WebRTC call, settings), docs for the voice providers",
+        "A chat's first frame ~120 ms after the tap instead of ~450",
+        "Close the 20 web parity gaps",
+        "Update non-major dependencies",
+        "Direct voice reconnect: moving-window stall check; re-send the mute state either way",
+        "Direct voice: a call survives dead zones; a stuck socket is replaced by a new one"
+      ],
+      "page": "https://github.com/yvokeller/strudel-agent-releases/releases/tag/v0.2.32"
+    },
+    {
       "version": "0.2.31",
       "build": "202611251001",
       "commit": "84e50e9816d99f2ec0f3acfc482538bb16274935",
