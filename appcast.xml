@@ -7,6 +7,16 @@
     <description>Updates of Strudel for macOS</description>
     <language>en</language>
     <item>
+      <title>Version 0.2.33</title>
+      <pubDate>Sat, 26 Dec 2026 20:25:49 +0000</pubDate>
+      <sparkle:version>202612262023</sparkle:version>
+      <sparkle:shortVersionString>0.2.33</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/yvokeller/strudel-agent-releases/releases/tag/v0.2.33</sparkle:fullReleaseNotesLink>
+      <description><![CDATA[<ul><li>Overlay recording survives a lost headset microphone and clicks outside</li><li>Agents draw and set their own animated avatar</li><li>Animated spiral or avatar picture on the call screen (iOS, web)</li><li>Simple design across the native app</li><li>Optional Simple layout and animated spiral avatars (web, Mac, iPhone)</li><li>Siri calls agents (&quot;Ruf Strudel über Strudel an&quot;)</li></ul>]]></description>
+      <enclosure url="https://github.com/yvokeller/strudel-agent-releases/releases/download/v0.2.33/Strudel-0.2.33-202612262023.dmg" length="29396187" type="application/octet-stream" sparkle:edSignature="JmtqgVXF4kSfSfAj9mI4DEu2iVASlP7oupVHnZ7vCNU4WVJ7VoBibgbmZafPwKQxEXlbF7mMObLakmLa+5duCg=="/>
+    </item>
+    <item>
       <title>Version 0.2.32</title>
       <pubDate>Sun, 20 Dec 2026 11:12:08 +0000</pubDate>
       <sparkle:version>202612201109</sparkle:version>
@@ -195,16 +205,6 @@
       <sparkle:fullReleaseNotesLink>https://github.com/yvokeller/strudel-agent-releases/releases/tag/v0.2.14</sparkle:fullReleaseNotesLink>
       <description><![CDATA[<ul><li>XAI calls: typing sound after 0.8 s instead of 1.2 s (web THINKING_DELAY_MS, app typingDelay)</li></ul>]]></description>
       <enclosure url="https://github.com/yvokeller/strudel-agent-releases/releases/download/v0.2.14/Strudel-0.2.14-202610150528.dmg" length="27271335" type="application/octet-stream" sparkle:edSignature="QFSRCCP4oLGtvEGHG01Yv32O34CrNnFSAfGJlYOfxa8jVEjUw/qGpXXBk3xa0Vn2ZbWl2vEtTs6D6hF5cG+PDQ=="/>
-    </item>
-    <item>
-      <title>Version 0.2.13</title>
-      <pubDate>Thu, 15 Oct 2026 04:43:40 +0000</pubDate>
-      <sparkle:version>202610150441</sparkle:version>
-      <sparkle:shortVersionString>0.2.13</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <sparkle:fullReleaseNotesLink>https://github.com/yvokeller/strudel-agent-releases/releases/tag/v0.2.13</sparkle:fullReleaseNotesLink>
-      <description><![CDATA[<ul><li>XAI calls: typing sound after 1.2 s instead of 2.5 s (web THINKING_DELAY_MS, app typingDelay)</li><li>XAI calls: recorded typing sound (CC0) instead of the synthesized one, 2.5 s delay</li></ul>]]></description>
-      <enclosure url="https://github.com/yvokeller/strudel-agent-releases/releases/download/v0.2.13/Strudel-0.2.13-202610150441.dmg" length="27271355" type="application/octet-stream" sparkle:edSignature="SU18ASAYT/tn8aeentkEg9GZTov1mzTgzgPugvyMa92abNQZ+djR/WJ1e55jP2VzwnVba60NxP9QcTcznTIzBA=="/>
     </item>
   </channel>
 </rss>

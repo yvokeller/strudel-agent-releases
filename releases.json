@@ -1,6 +1,25 @@
 {
   "releases": [
     {
+      "version": "0.2.33",
+      "build": "202612262023",
+      "commit": "2a3409c069865ed37bdd78c600237cb832e0b682",
+      "date": "2026-12-26T20:25:49Z",
+      "url": "https://github.com/yvokeller/strudel-agent-releases/releases/download/v0.2.33/Strudel-0.2.33-202612262023.dmg",
+      "length": 29396187,
+      "edSignature": "JmtqgVXF4kSfSfAj9mI4DEu2iVASlP7oupVHnZ7vCNU4WVJ7VoBibgbmZafPwKQxEXlbF7mMObLakmLa+5duCg==",
+      "minimumSystemVersion": "26.0",
+      "notes": [
+        "Overlay recording survives a lost headset microphone and clicks outside",
+        "Agents draw and set their own animated avatar",
+        "Animated spiral or avatar picture on the call screen (iOS, web)",
+        "Simple design across the native app",
+        "Optional Simple layout and animated spiral avatars (web, Mac, iPhone)",
+        "Siri calls agents (\"Ruf Strudel \u00fcber Strudel an\")"
+      ],
+      "page": "https://github.com/yvokeller/strudel-agent-releases/releases/tag/v0.2.33"
+    },
+    {
       "version": "0.2.32",
       "build": "202612201109",
       "commit": "18366efb47c0cd5b74a9b0de35410fd5cbf41bce",
