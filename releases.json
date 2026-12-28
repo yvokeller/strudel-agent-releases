@@ -1,6 +1,20 @@
 {
   "releases": [
     {
+      "version": "0.2.34",
+      "build": "202612281403",
+      "commit": "ccdeff08c06d5fc0e12ffc1395b356800f344378",
+      "date": "2026-12-28T14:05:54Z",
+      "url": "https://github.com/yvokeller/strudel-agent-releases/releases/download/v0.2.34/Strudel-0.2.34-202612281403.dmg",
+      "length": 29417921,
+      "edSignature": "LomdusBAT3laU29K8LFTHf/Jzw0x4O162Di3qu6SpaRuFPtoJ9SR2q+36ZtCLuz+rJ7BIUy3xFSd/f3cFvqUAw==",
+      "minimumSystemVersion": "26.0",
+      "notes": [
+        "Request_location, one position from the owner per tap, on web, iOS and Mac"
+      ],
+      "page": "https://github.com/yvokeller/strudel-agent-releases/releases/tag/v0.2.34"
+    },
+    {
       "version": "0.2.33",
       "build": "202612262023",
       "commit": "2a3409c069865ed37bdd78c600237cb832e0b682",

@@ -7,6 +7,16 @@
     <description>Updates of Strudel for macOS</description>
     <language>en</language>
     <item>
+      <title>Version 0.2.34</title>
+      <pubDate>Mon, 28 Dec 2026 14:05:54 +0000</pubDate>
+      <sparkle:version>202612281403</sparkle:version>
+      <sparkle:shortVersionString>0.2.34</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/yvokeller/strudel-agent-releases/releases/tag/v0.2.34</sparkle:fullReleaseNotesLink>
+      <description><![CDATA[<ul><li>Request_location, one position from the owner per tap, on web, iOS and Mac</li></ul>]]></description>
+      <enclosure url="https://github.com/yvokeller/strudel-agent-releases/releases/download/v0.2.34/Strudel-0.2.34-202612281403.dmg" length="29417921" type="application/octet-stream" sparkle:edSignature="LomdusBAT3laU29K8LFTHf/Jzw0x4O162Di3qu6SpaRuFPtoJ9SR2q+36ZtCLuz+rJ7BIUy3xFSd/f3cFvqUAw=="/>
+    </item>
+    <item>
       <title>Version 0.2.33</title>
       <pubDate>Sat, 26 Dec 2026 20:25:49 +0000</pubDate>
       <sparkle:version>202612262023</sparkle:version>
@@ -195,16 +205,6 @@
       <sparkle:fullReleaseNotesLink>https://github.com/yvokeller/strudel-agent-releases/releases/tag/v0.2.15</sparkle:fullReleaseNotesLink>
       <description><![CDATA[<ul><li>Start macOS app in menu bar and show Dock icon with main window</li><li>Owner-facing task panel replacing Open Loops</li><li>Push presence: no &#x27;active&#x27; without input (Mac overlay idle gate, synthetic pointermove), device in the push log, silent badge on drop</li></ul>]]></description>
       <enclosure url="https://github.com/yvokeller/strudel-agent-releases/releases/download/v0.2.15/Strudel-0.2.15-202610161411.dmg" length="27275068" type="application/octet-stream" sparkle:edSignature="3OE7CvHRRLL0UI/5NXU6caXwQCWJ131JtumsE4Scb00jkQbdGcvOILJIoBsrwnWp1u07t3br8vV38fbCH5PtDw=="/>
-    </item>
-    <item>
-      <title>Version 0.2.14</title>
-      <pubDate>Thu, 15 Oct 2026 05:30:31 +0000</pubDate>
-      <sparkle:version>202610150528</sparkle:version>
-      <sparkle:shortVersionString>0.2.14</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <sparkle:fullReleaseNotesLink>https://github.com/yvokeller/strudel-agent-releases/releases/tag/v0.2.14</sparkle:fullReleaseNotesLink>
-      <description><![CDATA[<ul><li>XAI calls: typing sound after 0.8 s instead of 1.2 s (web THINKING_DELAY_MS, app typingDelay)</li></ul>]]></description>
-      <enclosure url="https://github.com/yvokeller/strudel-agent-releases/releases/download/v0.2.14/Strudel-0.2.14-202610150528.dmg" length="27271335" type="application/octet-stream" sparkle:edSignature="QFSRCCP4oLGtvEGHG01Yv32O34CrNnFSAfGJlYOfxa8jVEjUw/qGpXXBk3xa0Vn2ZbWl2vEtTs6D6hF5cG+PDQ=="/>
     </item>
   </channel>
 </rss>
