@@ -1,6 +1,23 @@
 {
   "releases": [
     {
+      "version": "0.2.35",
+      "build": "202612301355",
+      "commit": "6bc8cee3361fabb620a832c2e7d56f70a4ee4cb9",
+      "date": "2026-12-30T13:58:15Z",
+      "url": "https://github.com/yvokeller/strudel-agent-releases/releases/download/v0.2.35/Strudel-0.2.35-202612301355.dmg",
+      "length": 29436308,
+      "edSignature": "qtlmKJ6knUnrYWCevQpxohodswym1S7BfsKVRMFD22AzEqG4dfGRnoW7Wjb4zqPHAzE1FAUsL5+GRBbm+9M/DQ==",
+      "minimumSystemVersion": "26.0",
+      "notes": [
+        "Live Activity can show Needs you and Cancelled",
+        "The same states in the overlay",
+        "The same states on iPhone and iPad",
+        "Live location from the iPhone, and Location in the chat's + menu"
+      ],
+      "page": "https://github.com/yvokeller/strudel-agent-releases/releases/tag/v0.2.35"
+    },
+    {
       "version": "0.2.34",
       "build": "202612281403",
       "commit": "ccdeff08c06d5fc0e12ffc1395b356800f344378",
